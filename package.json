@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "api": "npx json-server src/data/api.json -p 3001",
+    "api": "npx json-server src/data/api.json -p 3006",
     "dev": "next dev --turbopack",
     "build": "next build --turbopack",
     "start": "next start"
